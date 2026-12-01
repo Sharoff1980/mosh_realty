@@ -6,6 +6,149 @@
 
 const PROPERTIES = [
   {
+    id: '606-the-address-134',
+    status: 'For Rent',
+    badgeClass: 'badge-rent',
+    price: 'USD 3000',
+    name: '606 The Address',
+    location: 'Colombo 3',
+    beds: 3, baths: 2, sqft: '1665', furnished: false,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/606-dec1/head.jpeg',
+    gallery: [
+      './Images/606-dec1/1.jpg',
+      './Images/606-dec1/2.jpg',
+      './Images/606-dec1/3.jpg',
+      './Images/606-dec1/4.jpg',
+      './Images/606-dec1/5.jpg',
+      './Images/606-dec1/6.jpg',
+      './Images/606-dec1/7.jpg',
+      './Images/606-dec1/8.jpg',
+    ],
+    description: `For Rent | 606 The Address | Colombo 03
+(Ref – MRA134)
+📍 Colombo 03
+ - Bedrooms: 3
+ - Bathrooms: 2
+ - Sq ft area: 1,665 sqft
+ - Furnishing: Unfurnished
+ - Facilities: Swimming Pool & Jacuzzi, Gym, Sky Garden, Banquet Hall, Mini Cinema, Game Space, Kids' Play Area, Café, In-House Supermarket, Laundry Service, Concierge, High-Speed Elevators, Backup Power, 24/7 Security
+Rent - USD 3,000 / Month
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforrent #theaddress #colombo03 #moshrealty`,
+    features: ["3 Bedrooms", "2 Bathrooms", "1,665 sq. ft. living space", "Unfurnished", "Swimming pool & Jacuzzi", "Gym", "Sky garden", "Banquet hall", "Mini cinema", "Game space", "Kids' play area", "Café", "In-house supermarket", "Laundry service", "Concierge", "High-speed elevators", "Backup power", "24/7 security"],
+    whatsapp: '+94777150066',
+},
+{
+    id: 'clearpoint-residences-127',
+    status: 'For Rent',
+    badgeClass: 'badge-rent',
+    price: 'LKR 480K',
+    name: 'Clearpoint Residences',
+    location: 'Rajagiriya',
+    beds: 3, baths: 3, sqft: '2400', furnished: false,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/clearpoint-resi/head.jpg',
+    gallery: [
+      './Images/clearpoint-resi/1.jpg',
+      './Images/clearpoint-resi/2.jpg',
+      './Images/clearpoint-resi/3.jpg',
+      './Images/clearpoint-resi/4.jpg',
+      './Images/clearpoint-resi/5.jpg',
+      './Images/clearpoint-resi/6.jpg',
+      './Images/clearpoint-resi/7.jpg',
+      './Images/clearpoint-resi/8.jpg',
+      './Images/clearpoint-resi/9.jpg',
+      './Images/clearpoint-resi/10.jpg',
+      './Images/clearpoint-resi/11.jpg',
+    ],
+    description: `For Rent | Clearpoint Residences | Rajagiriya
+(Ref – MRA127)
+📍 Rajagiriya
+ - Bedrooms: 3
+ - Bathrooms: 3
+ - Sq ft area: 2,400 sqft
+ - Furnishing: Unfurnished
+ - Facilities: Swimming Pool, Fully Equipped Gym, Clubhouse, Premium Residential Amenities
+Rent - LKR 480,000 / Month
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforrent #clearpoint #rajagiriya #moshrealty`,
+    features: ["3 Bedrooms", "3 Bathrooms", "2,400 sq. ft. living space", "Unfurnished", "Swimming pool", "Fully equipped gym", "Clubhouse", "Premium residential amenities"],
+    whatsapp: '+94777150066',
+},
+{
+    id: 'capital-heights-123',
+    status: 'For Rent',
+    badgeClass: 'badge-rent',
+    price: 'LKR 575K',
+    name: 'Capital Heights',
+    location: 'Rajagiriya',
+    beds: 3, baths: 3, sqft: '1900', furnished: true,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/capital-heights/head.jpg',
+    gallery: [
+      './Images/capital-heights/1.jpg',
+      './Images/capital-heights/2.jpg',
+      './Images/capital-heights/3.jpg',
+      './Images/capital-heights/4.jpg',
+      './Images/capital-heights/5.jpg',
+      './Images/capital-heights/6.jpg',
+      './Images/capital-heights/7.jpg',
+      './Images/capital-heights/8.jpg',
+      './Images/capital-heights/9.jpg',
+    ],
+    description: `For Rent | Capital Heights | Rajagiriya
+(Ref – MRA123)
+📍 Rajagiriya
+ - Bedrooms: 3
+ - Bathrooms: 3
+ - Sq ft area: 1,900 sqft
+ - Furnishing: Furnished
+ - Features: Bird Sanctuary View, 1 Parking Space, Infinity Swimming Pool, Fully Equipped Gym, Sauna & Steam Rooms, Sky Garden, Rooftop Terrace, Function Room, Business Center, Maid's Room & Bathroom, Coffee Shop & On-Site Convenience Store
+Expected Rent - LKR 575,000 / Month
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforrent #capitalheights #rajagiriya #moshrealty`,
+    features: ["3 Bedrooms", "3 Bathrooms", "1,900 sq. ft. living space", "Furnished", "Bird sanctuary view", "1 parking space", "Infinity swimming pool", "Fully equipped gym", "Sauna & steam rooms", "Sky garden", "Rooftop terrace", "Function room", "Business center", "Maid's room & bathroom", "Coffee shop & on-site convenience store"],
+    whatsapp: '+94777150066',
+},
+{
+    id: 'tri-zen-126',
+    status: 'For Rent',
+    badgeClass: 'badge-rent',
+    price: 'LKR 600K',
+    name: 'The Tri-zen by John Keells Properties',
+    location: 'Colombo 2',
+    beds: 2, baths: 2, sqft: '743', furnished: true,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/trizen-dec1/head.jpg',
+    gallery: [
+      './Images/trizen-dec1/1.jpg',
+      './Images/trizen-dec1/2.jpg',
+      './Images/trizen-dec1/3.jpg',
+      './Images/trizen-dec1/4.jpg',
+      './Images/trizen-dec1/5.jpg',
+      './Images/trizen-dec1/6.jpg',
+      './Images/trizen-dec1/7.jpg',
+    ],
+    description: `For Rent | TRI-ZEN | Colombo 02
+(Ref – MRA126)
+📍 Colombo 02
+ - Bedrooms: 2
+ - Bathrooms: 2
+ - Sq ft area: 743 sqft
+ - Furnishing: Fully Furnished
+ - Facilities: Infinity Swimming Pool, Fully Equipped Gym, High-Speed Elevators, Safe & Secure Parking, 24-Hour Security with CCTV, Children's Play Area, Function & Entertainment Rooms, Jogging & Leisure Areas, Rooftop Relaxation Areas
+Rent - LKR 600,000 / Month
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforrent #trizen #colombo02 #moshrealty`,
+    features: ["2 Bedrooms", "2 Bathrooms", "743 sq. ft. living space", "Fully furnished", "Infinity swimming pool", "Fully equipped gym", "High-speed elevators", "Safe & secure parking", "24-hour security with CCTV", "Children's play area", "Function & entertainment rooms", "Jogging & leisure areas", "Rooftop relaxation areas"],
+    whatsapp: '+94777150066',
+},
+  {
     id: '7th-sense-132',
     status: 'For Rent',
     badgeClass: 'badge-rent',
