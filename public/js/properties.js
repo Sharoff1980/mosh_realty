@@ -6,6 +6,367 @@
 
 const PROPERTIES = [
   {
+    id: 'the-monarch-145',
+    status: 'For Sale',
+    badgeClass: 'badge-sale',
+    price: 'LKR 94 Mn',
+    name: 'The Monarch',
+    location: 'Colombo 3',
+    beds: 2, baths: 2, sqft: '1040', furnished: true,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/monarch-145/head.jpeg',
+    gallery: [
+      './Images/monarch-145/1.jpg',
+      './Images/monarch-145/2.jpg',
+      './Images/monarch-145/3.jpg',
+      './Images/monarch-145/4.jpg',
+      './Images/monarch-145/5.jpg',
+      './Images/monarch-145/6.jpg',
+      './Images/monarch-145/7.jpg',
+    ],
+    description: `For Sale | The Monarch | Colombo 03
+(Ref – MRA145)
+📍 Colombo 03
+ - Bedrooms: 2
+ - Bathrooms: 2
+ - Sq ft area: 1,040 sqft
+ - Furnishing: Furnished
+ - Features: Swimming Pool, Gymnasium, Saunas, 24/7 Security with CCTV, Power Backup Generator, Covered Parking
+Expected Price - LKR 94 Million
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforsale #colomboliving #luxuryapartment #moshrealty`,
+    features: ["2 Bedrooms", "2 Bathrooms", "1,040 sq. ft. living space", "Furnished", "Swimming pool", "Gymnasium", "Saunas", "24/7 security with CCTV", "Power backup generator", "Covered parking"],
+    whatsapp: '+94777150066',
+},
+{
+    id: 'iconic-galaxy-144',
+    status: 'For Sale',
+    badgeClass: 'badge-sale',
+    price: 'LKR 70 Mn',
+    name: 'Iconic Galaxy',
+    location: 'Rajagiriya',
+    beds: 3, baths: 3, sqft: '1600', furnished: false,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/iconic-144/head.jpeg',
+    gallery: [
+      './Images/iconic-144/1.jpg',
+      './Images/iconic-144/2.jpg',
+      './Images/iconic-144/3.jpg',
+      './Images/iconic-144/4.jpg',
+      './Images/iconic-144/5.jpg',
+      './Images/iconic-144/6.jpg',
+      './Images/iconic-144/7.jpg',
+    ],
+    description: `For Sale | Iconic Galaxy | Rajagiriya
+(Ref – MRA144)
+📍 Rajagiriya
+ - Bedrooms: 3
+ - Bathrooms: 3
+ - Sq ft area: 1,600 sqft
+ - Furnishing: Unfurnished
+ - Features: Glass-Walled Observatory, Rooftop Café, Swimming Pool & Spa, Gym, Yoga Center, Squash Court, Mini Theatre, Indoor Play Zone, Business Center, Banquet Hall, Serviced Guest Rooms, Mini Supermarket, 24/7 Security
+Expected Price - LKR 70 Million
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforsale #rajagiriya #luxuryapartment #moshrealty`,
+    features: ["3 Bedrooms", "3 Bathrooms", "1,600 sq. ft. living space", "Unfurnished", "Glass-walled observatory", "Rooftop café", "Swimming pool & spa", "Gym", "Yoga center", "Squash court", "Mini theatre", "Indoor play zone", "Business center", "Banquet hall", "Serviced guest rooms", "Mini supermarket", "24/7 security"],
+    whatsapp: '+94777150066',
+},
+  {
+    id: 'trizen-138',
+    status: 'For Rent',
+    badgeClass: 'badge-rent',
+    price: 'LKR 450K',
+    name: 'The Tri-zen by John Keells Properties',
+    location: 'Colombo 2',
+    beds: 1, baths: 1, sqft: '520', furnished: true,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/trizen-138/head.jpg',
+    gallery: [
+      './Images/trizen-138/1.jpg',
+      './Images/trizen-138/2.jpg',
+      './Images/trizen-138/3.jpg',
+      './Images/trizen-138/4.jpg',
+      './Images/trizen-138/5.jpg',
+      './Images/trizen-138/6.jpg',
+      './Images/trizen-138/7.jpg',
+      './Images/trizen-138/8.jpg',
+      './Images/trizen-138/9.jpg',
+      './Images/trizen-138/10.jpg',
+      './Images/trizen-138/11.jpg',
+      './Images/trizen-138/12.jpg',
+      './Images/trizen-138/13.jpg',
+    ],
+    description: `For Rent | Trizen | Colombo 02
+(Ref – MRA138)
+📍 Colombo 02
+ - Bedrooms: 1
+ - Bathrooms: 1
+ - Sq ft area: 520 sqft
+ - Furnishing: Furnished
+ - Features: Swimming Pool, Gym, Jogging Track, Badminton Courts, Cinema & Entertainment Area
+Expected Rent - LKR 450,000 / Month
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforrent #colomboliving #luxuryapartment #moshrealty`,
+    features: ["1 Bedroom", "1 Bathroom", "520 sq. ft. living space", "Furnished", "Swimming pool", "Gym", "Jogging track", "Badminton courts", "Cinema & entertainment area"],
+    whatsapp: '+94777150066',
+},
+{
+    id: 'altitude-residencies-136',
+    status: 'For Rent',
+    badgeClass: 'badge-rent',
+    price: 'LKR 600K',
+    name: 'Altitude Residencies',
+    location: 'Colombo 3',
+    beds: 3, baths: 2, sqft: '1800', furnished: false,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/altitude-136/head.jpg',
+    gallery: [
+      './Images/altitude-136/1.jpg',
+      './Images/altitude-136/2.jpg',
+      './Images/altitude-136/3.jpg',
+      './Images/altitude-136/4.jpg',
+      './Images/altitude-136/5.jpg',
+      './Images/altitude-136/6.jpg',
+      './Images/altitude-136/7.jpg',
+      './Images/altitude-136/8.jpg',
+    ],
+    description: `For Rent | Altitude Residencies | Colombo 03
+(Ref – MRA136)
+📍 Colombo 03
+ - Bedrooms: 3
+ - Bathrooms: 2
+ - Sq ft area: 1,800 sqft
+ - Furnishing: Unfurnished
+ - Features: Swimming Pool, Fully Equipped Gym, Covered Parking, Elevators with Biometric Access, 24/7 CCTV Security, Generator Backup & Recreational Spaces such as Party / Table Tennis Room
+ - Terms: 6 Months Deposit, 6 Months Advance
+Expected Rent - LKR 600,000 / Month
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforrent #colomboliving #luxuryapartment #moshrealty`,
+    features: ["3 Bedrooms", "2 Bathrooms", "1,800 sq. ft. living space", "Unfurnished", "Swimming pool", "Fully equipped gym", "Covered parking", "Elevators with biometric access", "24/7 CCTV security", "Generator backup", "Party / table tennis room", "6 months deposit", "6 months advance"],
+    whatsapp: '+94777150066',
+},
+{
+    id: 'oval-view-residencies-140',
+    status: 'For Rent',
+    badgeClass: 'badge-rent',
+    price: 'LKR 230K',
+    name: 'Oval View Residencies',
+    location: 'Colombo 8',
+    beds: 3, baths: 2, sqft: '1000', furnished: true,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/oval-view-140/head.jpg',
+    gallery: [
+      './Images/oval-view-140/1.jpg',
+      './Images/oval-view-140/2.jpg',
+      './Images/oval-view-140/3.jpg',
+      './Images/oval-view-140/4.jpg',
+      './Images/oval-view-140/5.jpg',
+      './Images/oval-view-140/6.jpg',
+      './Images/oval-view-140/7.jpg',
+      './Images/oval-view-140/8.jpg',
+    ],
+    description: `For Rent | Oval View Residencies | Colombo 08
+(Ref – MRA140)
+📍 Colombo 08
+ - Bedrooms: 3
+ - Bathrooms: 2
+ - Sq ft area: 1,000 sqft
+ - Furnishing: Furnished
+ - Features: Swimming Pool, Fitness Room, Lounge, Children's Play Area, Covered Parking with EV Charging, Elevators, Backup Power & 24-Hour Security with CCTV
+ - Terms: 3 Months Advance, 1 Month Security Deposit & Maintenance LKR 8,647
+Expected Rent - LKR 230,000 / Month
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforrent #colomboliving #luxuryapartment #moshrealty`,
+    features: ["3 Bedrooms", "2 Bathrooms", "1,000 sq. ft. living space", "Furnished", "Swimming pool", "Fitness room", "Lounge", "Children's play area", "Covered parking with EV charging", "Elevators", "Backup power", "24-hour security with CCTV", "3 months advance", "1 month security deposit", "Maintenance LKR 8,647"],
+    whatsapp: '+94777150066',
+},
+{
+    id: 'fairway-elements-139',
+    status: 'For Rent',
+    badgeClass: 'badge-rent',
+    price: 'LKR 700K',
+    name: 'Fairway Elements',
+    location: 'Rajagiriya',
+    beds: 4, baths: 4, sqft: '2400', furnished: true,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/fairway-139/head.jpg',
+    gallery: [
+      './Images/fairway-139/1.jpg',
+      './Images/fairway-139/2.jpg',
+      './Images/fairway-139/3.jpg',
+      './Images/fairway-139/4.jpg',
+      './Images/fairway-139/5.jpg',
+      './Images/fairway-139/6.jpg',
+      './Images/fairway-139/7.jpg',
+      './Images/fairway-139/8.jpg',
+      './Images/fairway-139/9.jpg',
+      './Images/fairway-139/10.jpg',
+    ],
+    description: `For Rent | Fairway Elements | Rajagiriya
+(Ref – MRA139)
+📍 Rajagiriya
+ - Bedrooms: 4
+ - Bathrooms: 4
+ - Sq ft area: 2,400 sqft
+ - Furnishing: Furnished
+ - Features: Swimming Pool, Gym, Lounge, Clubhouse, Banquet Hall, Meeting Room, Games Room, Sports Courts, Diner, Mini Mart, Walking Track & Parking
+ - Terms: 2 Months Security Deposit / 4 Months Upfront
+Expected Rent - LKR 700,000 / Month
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforrent #colomboliving #luxuryapartment #moshrealty`,
+    features: ["4 Bedrooms", "4 Bathrooms", "2,400 sq. ft. living space", "Furnished", "Swimming pool", "Gym", "Lounge", "Clubhouse", "Banquet hall", "Meeting room", "Games room", "Sports courts", "Diner", "Mini mart", "Walking track", "Parking", "2 months security deposit", "4 months upfront"],
+    whatsapp: '+94777150066',
+},
+{
+    id: 'luna-tower-142',
+    status: 'For Sale',
+    badgeClass: 'badge-sale',
+    price: 'LKR 89 Mn',
+    name: 'Luna Tower',
+    location: 'Colombo 2',
+    beds: 2, baths: 2, sqft: '1001', furnished: false,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/luna-142/head.jpg',
+    gallery: [
+      './Images/luna-142/1.jpg',
+      './Images/luna-142/2.jpg',
+      './Images/luna-142/3.jpg',
+      './Images/luna-142/4.jpg',
+      './Images/luna-142/5.jpg',
+      './Images/luna-142/6.jpg',
+      './Images/luna-142/7.jpg',
+      './Images/luna-142/8.jpg',
+    ],
+    description: `For Sale | Luna Tower | Colombo 02
+(Ref – MRA142)
+📍 Colombo 02
+ - Bedrooms: 2
+ - Bathrooms: 2
+ - Sq ft area: 1,001 sqft
+ - Furnishing: Unfurnished
+ - Features: Rooftop Infinity Pool, Kids' Pool, Fitness Centre, Clubhouse & Lounge, Landscaped Garden Terrace, Kids' Play Area, 24/7 Security
+Expected Price - LKR 89 Million
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforsale #colomboliving #luxuryapartment #moshrealty`,
+    features: ["2 Bedrooms", "2 Bathrooms", "1,001 sq. ft. living space", "Unfurnished", "Rooftop infinity pool", "Kids' pool", "Fitness centre", "Clubhouse & lounge", "Landscaped garden terrace", "Kids' play area", "24/7 security"],
+    whatsapp: '+94777150066',
+},
+{
+    id: 'astoria-tower-135',
+    status: 'For Sale',
+    badgeClass: 'badge-sale',
+    price: 'LKR 100 Mn',
+    name: 'Astoria Tower',
+    location: 'Colombo 3',
+    beds: 3, baths: 3, sqft: '1538', furnished: false,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/astoria-135/head.jpg',
+    gallery: [
+      './Images/astoria-135/1.jpg',
+      './Images/astoria-135/2.jpg',
+      './Images/astoria-135/3.jpg',
+      './Images/astoria-135/4.jpg',
+      './Images/astoria-135/5.jpg',
+      './Images/astoria-135/6.jpg',
+      './Images/astoria-135/7.jpg',
+      './Images/astoria-135/8.jpg',
+    ],
+    description: `For Sale | Astoria Tower | Colombo 03
+(Ref – MRA135)
+📍 Colombo 03
+ - Bedrooms: 3
+ - Bathrooms: 3
+ - Sq ft area: 1,538 sqft
+ - Furnishing: Semi Furnished
+ - Features: Gym, Squash Court, Snooker Room, Yoga Room, Indoor & Outdoor Swimming Pool, Jogging and Cycling Tracks, Parking, 24 Hour Security & 24 Hour Generator
+Expected Price - LKR 100 Million
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforsale #colomboliving #luxuryapartment #moshrealty`,
+    features: ["3 Bedrooms", "3 Bathrooms", "1,538 sq. ft. living space", "Semi furnished", "Gym", "Squash court", "Snooker room", "Yoga room", "Indoor swimming pool", "Outdoor swimming pool", "Jogging track", "Cycling track", "Parking", "24-hour security", "24-hour generator"],
+    whatsapp: '+94777150066',
+},
+{
+    id: 'iconic-galaxy-128',
+    status: 'For Sale',
+    badgeClass: 'badge-sale',
+    price: 'LKR 85 Mn',
+    name: 'Iconic Galaxy',
+    location: 'Rajagiriya',
+    beds: 3, baths: 3, sqft: '1650', furnished: false,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/iconic-128/head.jpeg',
+    gallery: [
+      './Images/iconic-128/1.jpg',
+      './Images/iconic-128/2.jpg',
+      './Images/iconic-128/3.jpg',
+      './Images/iconic-128/4.jpg',
+      './Images/iconic-128/5.jpg',
+      './Images/iconic-128/6.jpg',
+      './Images/iconic-128/7.jpg',
+      './Images/iconic-128/8.jpg',
+      './Images/iconic-128/9.jpg',
+      './Images/iconic-128/10.jpg',
+    ],
+    description: `For Sale | Iconic Galaxy | Rajagiriya
+(Ref – MRA128)
+📍 Rajagiriya
+ - Bedrooms: 3
+ - Bathrooms: 3
+ - Sq ft area: 1,650 sqft
+ - Furnishing: Unfurnished
+ - Facilities: Rooftop Area, 24 Hour Security, Swimming Pool & Kids Pool, Gym, Spa, Convenience Store, Medical Center, Multi Court Sports Complex, Green Area, Car Wash, Sky Club Gym, Children's Library, Banquet Hall, Guest Room, Indoor Entertainment, Mini Theatre, 2 Parkings, Business Centre, Kids Play Area & Sandpit
+Price - LKR 85 Million
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforsale #iconicgalaxy #rajagiriya #moshrealty`,
+    features: ["3 Bedrooms", "3 Bathrooms", "1,650 sq. ft. living space", "Unfurnished", "Rooftop area", "24-hour security", "Swimming pool & kids pool", "Gym", "Spa", "Convenience store", "Medical center", "Multi court sports complex", "Green area", "Car wash", "Sky club gym", "Children's library", "Banquet hall", "Guest room", "Indoor entertainment", "Mini theatre", "2 parkings", "Business centre", "Kids play area & sandpit"],
+    whatsapp: '+94777150066',
+},
+
+{
+    id: 'trizen-141',
+    status: 'For Rent',
+    badgeClass: 'badge-rent',
+    price: 'USD 1650',
+    name: 'The Tri-zen by John Keells Properties',
+    location: 'Colombo 2',
+    beds: 2, baths: 2, sqft: '1001', furnished: false,
+    type: 'Apartment',
+    featured: true,
+    image: './Images/trizen-141/head.jpg',
+    gallery: [
+      './Images/trizen-141/1.jpg',
+      './Images/trizen-141/2.jpg',
+      './Images/trizen-141/3.jpg',
+      './Images/trizen-141/4.jpg',
+      './Images/trizen-141/5.jpg',
+      './Images/trizen-141/6.jpg',
+      './Images/trizen-141/7.jpg',
+    ],
+    description: `For Rent | Trizen | Colombo 02
+(Ref – MRA141)
+📍 Colombo 02
+ - Bedrooms: 2
+ - Bathrooms: 2
+ - Sq ft area: 1,001 sqft
+ - Furnishing: Semi Furnished
+ - Features: Swimming Pools, Indoor & Rooftop Gyms, Rooftop Mini Cinema, Badminton Court, Games Room, Jogging Track, Kids' Play Areas, EV Charging, In-House Laundry, Cafe / Minimarket, 24/7 Security
+ - Terms: 4 Months Deposit + 4 Months Advance
+Expected Rent - USD 1,650 / Month
+📞 Get in touch to schedule a viewing: 0777150066
+#apartmentforrent #colomboliving #luxuryapartment #moshrealty`,
+    features: ["2 Bedrooms", "2 Bathrooms", "1,001 sq. ft. living space", "Semi furnished", "Swimming pools", "Indoor & rooftop gyms", "Rooftop mini cinema", "Badminton court", "Games room", "Jogging track", "Kids' play areas", "EV charging", "In-house laundry", "Cafe / minimarket", "24/7 security", "4 months deposit", "4 months advance"],
+    whatsapp: '+94777150066',
+},
+  {
     id: '606-the-address-134',
     status: 'For Rent',
     badgeClass: 'badge-rent',
@@ -1900,7 +2261,7 @@ Expected Price - LKR 90 Million
     status: 'For Rent',
     badgeClass: 'badge-rent',
     price: 'USD 1400',
-    name: 'Monarch',
+    name: 'The Monarch',
     location: 'Colombo 3',
     beds: 2, baths: 2, sqft: '1100', furnished: true,
     type: 'Apartment',
