@@ -776,7 +776,7 @@ Expected Price - LKR 245 million
 
   {
     id: 'trizen-99',
-    status: 'For Rent',
+    status: 'Rented',
     badgeClass: 'badge-rent',
     price: 'LKR 500K',
     name: 'TriZen',
@@ -923,7 +923,7 @@ Price - LKR 128 Million
 },
 {
     id: 'astoria-115',
-    status: 'For Sale',
+    status: 'Sold',
     badgeClass: 'badge-sale',
     price: 'LKR 95 Mn',
     name: 'Astoria',
@@ -1100,7 +1100,7 @@ Rent - LKR 890,000 / Month
     id: 'prime-edmonton-1-106',
     status: 'For Sale',
     badgeClass: 'badge-sale',
-    price: 'LKR 81 Mn',
+    price: 'LKR 73.5 Mn',
     name: 'Prime Edmonton',
     location: 'Colombo 5',
     beds: 3, baths: 2, sqft: '1560', furnished: true,
@@ -1132,7 +1132,7 @@ Rent - LKR 890,000 / Month
  - Sq ft area: 1,560 sqft
  - Furnishing: Fully Furnished (Excluding TV & Side Console Table)
  - Amenities: Swimming Pool & Gym, Secure Gated Complex and Parking
-Price - LKR 81 Million
+Price - LKR 73.5 Million
 📞 Get in touch to schedule a viewing: 0777150066
 #apartmentforsale #colombo05 #primeresidencies #moshrealty`,
     features: ["3 Bedrooms + Maid's room with toilet", "2 Bathrooms", "1,560 sq. ft. living space", "Fully furnished (excluding TV & side console table)", "Swimming pool & gym", "Secure gated complex", "Parking"],
@@ -1282,7 +1282,7 @@ Price - LKR 85 Million
 
   {
     id: 'maison-sale',
-    status: 'For Sale',
+    status: 'Sold',
     badgeClass: 'badge-sale',
     price: 'LKR 135 Mn ',
     name: 'The Maison Apartments',
@@ -1738,7 +1738,7 @@ Rent - LKR 200,000 / Month
 },
 {
     id: 'trevose-apartments-98',
-    status: 'For Sale',
+    status: 'Sold',
     badgeClass: 'badge-sale',
     price: 'LKR 75 Mn',
     name: 'Trevose Apartments',
@@ -1930,7 +1930,7 @@ Expected Price - LKR 45 Million
   },
   {
     id: 'skyline-residencies-56',
-    status: 'For Sale',
+    status: 'Sold',
     badgeClass: 'badge-sale',
     price: 'LKR 45 Mn',
     name: 'Skyline Residencies',
@@ -2221,7 +2221,7 @@ Rent - LKR 320,000 / Month
   },
   {
     id: 'iconic-galaxy-65',
-    status: 'For Sale',
+    status: 'Sold',
     badgeClass: 'badge-sale',
     price: 'LKR 90 Mn',
     name: 'Iconic Galaxy',
@@ -2294,7 +2294,7 @@ Rent - USD 1,400 / Month
 
   {
     id: 'castle-regency',
-    status: 'For Sale',
+    status: 'Sold',
     badgeClass: 'badge-sale',
     price: 'LKR 43 Mn',
     name: 'Castle Regency',
@@ -3054,7 +3054,7 @@ Expected Price - LKR 60 Million
   },
   {
     id: 'astoria-sale',
-    status: 'For Sale',
+    status: 'Sold',
     badgeClass: 'badge-sale',
     price: 'LKR 115 Mn',
     name: 'Astoria',
